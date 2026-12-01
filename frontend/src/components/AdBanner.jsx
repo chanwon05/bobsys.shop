@@ -1,17 +1,26 @@
 import {useEffect, useRef, useState} from "react";
+import {Link} from "react-router-dom";
 
 const ads = [
   {
     image: "/images/배너5.jpg",
+    path: "/card",
+    label: "명함 종이재질 및 가격 보기",
   },
   {
     image: "/images/배너2.jpg",
+    path: "/banner",
+    label: "현수막 상품 보기",
   },
   {
     image: "/images/배너3.jpg",
+    path: "/leaflet",
+    label: "전단 및 포스터 상품 보기",
   },
   {
     image: "/images/배너4.jpg",
+    path: "/property",
+    label: "부동산할인 상품 보기",
   },
   {
     image: "/images/배너1.jpg",
@@ -97,6 +106,7 @@ const AdBanner = () => {
           {ad.image && (
             <div className="AdBanner-image-wrap">
               <img className="AdBanner-image" src={ad.image} alt="" />
+              {ad.path && <Link className="AdBanner-link" to={ad.path} aria-label={ad.label} />}
               {ad.signupUrl && (
                 <a className="AdBanner-signup" href={ad.signupUrl} aria-label="www.bobsys.co.kr 사이트로 이동" />
               )}
