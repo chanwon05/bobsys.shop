@@ -5,7 +5,7 @@ import {getToken, request} from "../services/api";
 const menus = [
     {name: "홈페이지 제작", path: "/page", submenu: {name: "포트폴리오", path: "/portfolio"}},
     {name: "명함", path: "/card", submenu: {name: "샘플보기", path: "/card/sample"}},
-    {name: "현수막", path: "/banner", submenu: {name: "샘플보기", path: "/banner/samples"}},
+    {name: "현수막/배너", path: "/banner", submenu: {name: "샘플보기", path: "/banner/samples"}},
     {name: "전단/포스터", path: "/leaflet", submenu: {name: "샘플보기", path: "/leaflet/samples"}},
     {name: "스티커", path: "/sticker", submenu: {name: "샘플보기", path: "/sticker/samples"}},
     {name: "봉투", path: "/envelope"},

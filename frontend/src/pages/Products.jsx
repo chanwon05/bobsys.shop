@@ -48,7 +48,7 @@ function Products({pagePath, title = "전체 상품"}) {
             ))}
           </div>}
           <p className="Catalog-count" aria-live="polite">{filtered.length}개의 상품</p>
-          <div className="ProductGrid">{filtered.map((product) => <ProductCard key={product.id} product={product} />)}</div>
+          <div className={`ProductGrid${pagePath === "/banner/samples" ? " ProductGrid-banner-samples" : ""}`}>{filtered.map((product) => <ProductCard key={product.id} product={product} />)}</div>
           {filtered.length === 0 && <p className="Catalog-message">표시할 상품이 없습니다.</p>}
         </>
       )}
